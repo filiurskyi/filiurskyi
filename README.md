@@ -11,11 +11,13 @@
 ![Bash](https://img.shields.io/badge/-Bash-EEE?&logo=Bash)
 
 I absolutely love technologies and engineering spanning from Hardware to Software. You may check out my [blog](https://filiurskyi.github.io/).
-
+<!--
 <div align="center">
   <img height="700" src="https://github-readme-stats.vercel.app/api/top-langs/?username=filiurskyi&layout=compact&theme=vision-friendly-dark&border_radius=10&card_width=360" />
     <br><br>
 </div>
+-->
+
 
 <!--
 ## 🛠️ Technologies
